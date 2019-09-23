@@ -4,4 +4,4 @@ Welcome to the BubblevBlaster wiki!
 
 [Bubble Blaster Live Site]TBD
 
-  * [Proposal](https://github.com/erinicole/RenameRunway/wiki/MVP-List)
+  * [Proposal](https://github.com/erinicole/BubbleBlaster)
